@@ -1,0 +1,47 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f1f3f5;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+.toolbar {
+    height: 55px;
+    padding: 0 20px;
+
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    background: #252a30;
+    color: white;
+}
+
+.toolbar strong {
+    font-size: 17px;
+}
+
+.toolbar span {
+    font-size: 12px;
+    color: #adb5bd;
+}
+
+.toolbar .hint {
+    margin-left: auto;
+}
+
+#canvas-container {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+canvas {
+    display: block;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px #0002;
+}

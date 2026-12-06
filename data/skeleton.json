@@ -1,0 +1,66 @@
+{
+    "version": 1,
+
+    "body": {
+        "torsoLength": 115,
+        "neckLength": 30,
+        "headRadius": 23,
+        "headOffset": 32,
+        "shoulderWidth": 44,
+        "hipWidth": 26
+    },
+
+    "arms": {
+        "upperLength": 65,
+        "lowerLength": 65,
+        "initialHandOffset": {
+            "left": [-85, -80],
+            "right": [85, -80]
+        }
+    },
+
+    "legs": {
+        "upperLength": 70,
+        "lowerLength": 70
+    },
+
+    "feet": {
+        "length": 44,
+        "height": 14,
+        "ankleOffset": 22
+    },
+
+    "joints": {
+        "pelvis": 13,
+        "chest": 7,
+        "neck": 6,
+        "shoulder": 6,
+        "elbow": 6,
+        "hand": 6,
+        "hip": 6,
+        "knee": 6,
+        "ankle": 6
+    },
+
+    "pose": {
+        "pelvisHeight": 180,
+        "pelvis_V_constrait_UP": 300,
+        "pelvis_V_constrait_DOWN": 20
+    },
+
+    "platform": {
+        "x": 60,
+        "y": 550,
+        "width": 840,
+        "height": 18
+    },
+    
+    "controls": {
+    "footAngleLimit": 110,
+    "footControlDistance": 24,
+    "footControlRadius": 5,
+    "torsoAngleLimit": 55,
+    "neckAngleLimit": 75
+   }
+
+}
